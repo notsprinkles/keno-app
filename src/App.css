@@ -1,0 +1,106 @@
+body {
+  background: #222;
+  color: #fff;
+  font-family: sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 5px;
+  margin: 20px 0;
+}
+
+.number {
+  background: #444;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.number.selected {
+  background: #da26da;
+}
+
+.number.hit {
+  background: limegreen;
+}
+
+button {
+  background: #da26da;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.results {
+  font-size: 18px;
+}
+
+.bank {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.bank input {
+  margin-left: 8px;
+  padding: 4px;
+  width: 60px;
+  font-size: 16px;
+}
+
+button + button {
+  background: #666;
+  color: white;
+}
+
+.number {
+  background: #444;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  transition: background 0.2s ease;
+}
+
+.number.selected {
+  background: #da26da;
+}
+
+.number.revealed {
+  background: #da26da;
+  animation: sparkle 0.6s ease-in-out;
+}
+
+.number.hit {
+  background: limegreen;
+  color: black;
+  font-weight: bold;
+  animation: hit-sparkle 0.6s ease-in-out;
+  box-shadow: 0 0 8px limegreen;
+}
+
+
+@keyframes sparkle {
+  0% { box-shadow: 0 0 0 transparent; }
+  50% { box-shadow: 0 0 10px #da26da; }
+  100% { box-shadow: 0 0 0 transparent; }
+}
+
+@keyframes hit-sparkle {
+  0% { box-shadow: 0 0 0 limegreen; }
+  50% { box-shadow: 0 0 15px limegreen; }
+  100% { box-shadow: 0 0 0 limegreen; }
+}
